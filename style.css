@@ -1,0 +1,46 @@
+
+
+body{
+    background-color: #514903;
+    color: bisque;
+    
+}
+
+form{
+    display: flex;
+    max-width: 200px;
+    margin: 0 auto;
+    flex-direction: column;
+    padding-top: 300px;
+    padding-right: 90px;
+}
+#guessednum{
+    height: 30px;
+    width: 300px;
+}
+#guessednum::placeholder{
+    font-size: 20px;
+    width: 200px;
+}
+#l1{
+    margin: 20px;
+    font-size: 40px;
+    color:seashell;
+    width: 380px;
+}
+.subbtn{
+    font-size: 14px;
+}
+.subbtn:hover{
+    cursor: pointer;
+    font-size: 20px;
+    border: 3px solid black;
+}
+
+h1{
+    width: 350px;
+}
+.result{
+    font-size: 40px;
+    width: 500px;
+}
